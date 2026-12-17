@@ -89,8 +89,6 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:100;op
 .name .ln{display:block;overflow:hidden}
 .name .ln span{display:inline-block}
 .role{font-family:var(--disp);font-size:clamp(22px,2.3vw,34px);line-height:1;text-transform:uppercase;color:var(--acc);min-height:2.1em}
-.role .caret{display:inline-block;width:3px;height:.9em;background:var(--acc);margin-left:4px;vertical-align:-.08em;animation:blink 1s steps(1) infinite}
-@keyframes blink{50%{opacity:0}}
 .hook{font-size:clamp(16px,1.25vw,19px);color:#d9d6cf;max-width:30ch;margin:16px 0 22px;line-height:1.5}
 .btns{display:flex;gap:10px;flex-wrap:wrap}
 .btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;padding:14px 18px;border-radius:2px;transition:transform .25s,background .25s,color .25s,border-color .25s}
@@ -1243,7 +1241,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset
   function typeRole(){
     var el = document.getElementById('role'), txt = 'International Business Development Manager', i = 0;
     if (reduce){ el.textContent = txt; return; }
-    el.innerHTML = '<span id="rt"></span><span class="caret"></span>';
+    el.innerHTML = '<span id="rt"></span>';
     var rt = document.getElementById('rt');
     (function tick(){ rt.textContent = txt.slice(0, ++i); if (i < txt.length) setTimeout(tick, 34 + Math.random()*40); })();
   }
