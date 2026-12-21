@@ -1,6 +1,6 @@
 # Omar Eladl
 
-> Omar Eladl is a Business Development Manager in channel and distributor sales, covering the GCC and international markets. In 10 years in sales and business development he has signed 30 distributor contracts in 14 countries, worth USD 3M+ in partner revenue, and he designs agentic AI workflows for sales: 11 AI agents and a personal AI operating system on Claude.
+> Omar Eladl is a Business Development Manager in channel and distributor sales, covering the GCC and international markets. In 10 years in sales and business development he has signed 30 distributor contracts in 14 countries, worth USD 3M+ in partner revenue, and he designs agentic AI workflows for sales (Agentic AI Workflow Designer): 11 AI agents and a personal AI operating system on Claude.
 
 Website: https://omar-eladl.com/
 LinkedIn: https://www.linkedin.com/in/itsomareladl
@@ -29,7 +29,7 @@ Email: omar@omar-eladl.com
 - Runs a personal AI operating system on Claude with 10+ custom skills and scheduled routines.
 - Human in the loop: he approves every message and offer, and leads every deal himself.
 - Built a company knowledge base, a CRM pipeline and management dashboards with quarterly and yearly reviews.
-- Builds and sells AI sales automation to companies (WhatsApp replies, calendar booking, meeting follow-up, new lead discovery).
+- Title in AI terms: Agentic AI Workflow Designer. Designs AI sales workflows (WhatsApp replies, old-lead follow-up, calendar booking, CRM updates) with human approval on every message.
 
 ## Skills
 Business development, channel partner management, market entry strategy, distributor sales, key account management, sales enablement, sales team leadership, cross-cultural negotiation, agentic AI workflows, prompt and context engineering, AI market research, CRM (Salesforce, Zoho Bigin, Odoo).
