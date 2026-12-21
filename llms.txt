@@ -1,37 +1,42 @@
 # Omar Eladl
 
-> Omar Eladl is an International Business Development Manager. For 10 years he has opened new channels and brought cultures into new markets: USD 4M+ signed across his career, 47 signed distributor contracts, partners in 14 countries, and 11 AI agents he built himself for sales work.
+> Omar Eladl is a Business Development Manager in channel and distributor sales, covering the GCC and international markets. In 10 years in sales and business development he has signed 30 distributor contracts in 14 countries, worth USD 3M+ in partner revenue, and he designs agentic AI workflows for sales: 11 AI agents and a personal AI operating system on Claude.
 
 Website: https://omar-eladl.com/
 LinkedIn: https://www.linkedin.com/in/itsomareladl
 Email: omar@omar-eladl.com
 
 ## Current role
-- International Business Development Manager at TAKAI, a Japanese automotive film brand (Dec 2020 to now, two promotions).
-- Leads a team of 10 that opens new countries and signs distributors.
+- International Business Development Manager at TAKAI, a Japanese automotive film brand (Dec 2020 to now, one employer with two promotions).
+- Leads a 10-person B2B team that opens new countries and signs distributors.
 - Partner network in 14 countries: UAE, Saudi Arabia, Kuwait, Qatar, Bahrain, Switzerland, Netherlands, Lithuania, Malaysia, Singapore, Taiwan, Cambodia, Libya, United States.
-- USD 3M+ total contract value and 47 signed distributor contracts, including 11 private label partnerships. Largest deal: USD 1M+ with a distributor in Saudi Arabia.
-- Built the company's commercial foundation: brand identity, business book, distributor contracts, terms and policies, shipping and installation standards, and a training academy.
+- 30 signed distributor contracts and USD 3M+ in partner revenue across his business development years, including 8 private label partnerships. 23 of the 30 partners still reorder today.
+- Largest contract: USD 300K with a private label distributor in Saudi Arabia, grown to about USD 1M in orders.
+- Built the company's commercial foundation, approved by management: brand identity, business book, distributor contracts, terms and policies, shipping and installation standards, and a training academy.
+- Owns partner sales enablement: trains new partners' sales teams online on product knowledge and how to sell it.
 
-## Earlier roles
-- Senior Business Development, TAKAI (2022 to 2023): opened Saudi Arabia, Qatar, Bahrain, Singapore, Taiwan and Cambodia; USD 1M+ from about 20 contracts.
-- B2B Sales Specialist, TAKAI (2020 to 2022): managed 50 to 80 business accounts in the UAE, Kuwait and Qatar; won back 3 of 5 lost accounts in two months.
-- Executive Sales Manager, Supa Koto, UAE (2018 to 2020): led a team of 8 from 8 to 80 sales a month; best month AED 680K, three times the target.
-- Senior Sales Executive, freelance, VOSKER and SPYPOINT smart cameras (2016 to 2018): sold USD 30K on a USD 14K target; named Top Achiever across Canada by VOSKER.
+## Earlier roles at TAKAI
+- Senior Business Development (Aug 2022 to Jun 2023): opened Saudi Arabia, Qatar, Bahrain, Singapore, Taiwan and Cambodia; signed 8 new distributors and managed 15 partner accounts in total, about USD 1M.
+- B2B Sales Specialist (Dec 2020 to Jul 2022): managed key business accounts in the UAE, Kuwait and Qatar; won back 3 of 5 lost accounts in two months.
+
+## Earlier employers
+- Supa Koto, UAE premium consumer brand (Sep 2018 to Nov 2020): Sales Specialist, then Sales Team Leader. Led a team of 8 from 8 to about 80 sales a month; steady 2x target, up to 3x in peak months; best month AED 680K.
+- VOSKER, Canadian smart security camera company, remote team (2016 to 2018): sold USD 30K against a USD 14K target as a rep, then promoted twice to Sales Team Leader of a 10-person team, 5 in consumer sales and 5 in B2B. Best month USD 150K against a USD 70K team target; B2B booked meetings grew from 4 to 34 a month. Earned VOSKER's Top Sales badge.
 
 ## AI work
-- Built 11 AI agents from scratch for market research, partner search, meeting briefs, deal offers and account reviews.
-- Studied 87 markets in 47 countries; a whole market in about one week (its money picture, its culture, how its buyers buy and how its decision makers think).
-- 20 deals closed with AI doing the preparation; he closed each one himself.
-- Built a company knowledge base, a CRM and management dashboards with quarterly and yearly reviews.
-- Runs his own business selling AI sales automation to companies (WhatsApp replies, calendar booking, meeting follow-up, new lead discovery).
+- Designed 11 AI agents for market research, partner search, meeting briefs, deal offers and account reviews.
+- Studied 87 markets in 47 countries with AI-assisted research, about 2 days per market (economy, culture, how buyers buy and how decision makers think).
+- Runs a personal AI operating system on Claude with 10+ custom skills and scheduled routines.
+- Human in the loop: he approves every message and offer, and leads every deal himself.
+- Built a company knowledge base, a CRM pipeline and management dashboards with quarterly and yearly reviews.
+- Builds and sells AI sales automation to companies (WhatsApp replies, calendar booking, meeting follow-up, new lead discovery).
 
 ## Skills
-International business development, market entry, channel and distributor sales, account management, relationship building, cross-cultural business, AI market research, AI sales automation.
+Business development, channel partner management, market entry strategy, distributor sales, key account management, sales enablement, sales team leadership, cross-cultural negotiation, agentic AI workflows, prompt and context engineering, AI market research, CRM (Salesforce, Zoho Bigin, Odoo).
 
 ## Education and certificates
-- Bachelor of Laws (LLB), Mansoura University, earned while working full time.
-- Mini MBA (2025), Finance Foundations (2025), Lean Six Sigma Foundations (2024), Leadership Mindsets (PMI PDU, 2024), Leading with Innovation in the Age of AI (NASBA CPE, 2026), Building Rapport with Customers (NASBA CPE, 2026).
+- Bachelor of Laws (LLB), Mansoura University, English section, earned while working full time.
+- Leading with Innovation in the Age of AI (NASBA CPE, 2026), Building Rapport with Customers (NASBA CPE, 2026), A Mini-MBA for Those Considering a Top MBA Program (2025), Finance Foundations (2025), Lean Six Sigma Foundations (2024), Leadership Mindsets (PMI PDU, 2024).
 
 ## Beyond work
 Art exhibitions and art events, rare and antique pieces, cultures, senior people worth learning from, and continuous learning.
